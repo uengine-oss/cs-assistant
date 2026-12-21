@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/sheet.py *)",
+      "Bash(python3 tools/wiki.py *)",
+      "Bash(python3 poller/poll.py *)",
+      "Write(./out/**)",
+      "Edit(./out/**)"
+    ]
+  }
+}

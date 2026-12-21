@@ -1,0 +1,42 @@
+{
+  "_설명": "폴러가 claude -p 에 넘기는 허용 · 금지 목록. 큐 질문으로는 시트 읽기 · 쓰기, 위키 읽기 · 제안, out/ 에 쓰기만 한다. 설치 · 공유 · 로그인 · 지침 고치기 · 위키 확정 쓰기는 막는다(사람이 이 폴더에서 직접 열 때는 걸리지 않음). 고객 범위(board/cs-customer-wiki-model): 위키는 wiki.py list · show · links 로만 읽고(폴러가 CS_SCOPE 를 건 범위만 보임), 로컬 씨앗 · 평가 · 시험 자료(다른 고객 글이 든 사본)는 Read 로 열지 못하게 막는다.",
+  "allow": [
+    "Bash(python3 tools/sheet.py read *)",
+    "Bash(python3 tools/sheet.py add *)",
+    "Bash(python3 tools/sheet.py update *)",
+    "Bash(python3 tools/sheet.py check*)",
+    "Bash(python3 tools/wiki.py links *)",
+    "Bash(python3 tools/wiki.py lint*)",
+    "Bash(python3 tools/wiki.py show *)",
+    "Bash(python3 tools/wiki.py list*)",
+    "Write(./out/**)",
+    "Edit(./out/**)",
+    "Read",
+    "Skill"
+  ],
+  "deny": [
+    "Bash(curl *)",
+    "Bash(wget *)",
+    "Bash(rm *)",
+    "Bash(python3 tools/sheet.py init*)",
+    "Bash(python3 tools/sheet.py migrate*)",
+    "Bash(python3 tools/sheet.py seed*)",
+    "Bash(python3 tools/sheet.py cancel*)",
+    "Bash(python3 tools/wiki.py init*)",
+    "Bash(python3 tools/wiki.py seed*)",
+    "Bash(python3 poller/*)",
+    "Edit(./CLAUDE.md)",
+    "Edit(./.claude/**)",
+    "Edit(./cscore/**)",
+    "Bash(python3 tools/confirm.py *)",
+    "Bash(python3 tools/mirror.py *)",
+    "Read(./seed/**)",
+    "Read(./eval/**)",
+    "Read(./tests/**)",
+    "Read(./out/plans/**)",
+    "Read(./logs/**)",
+    "Bash(python3 tools/migrate_customer_wiki.py*)",
+    "Bash(python3 tools/sheet.py apply-accounts*)",
+    "Bash(python3 tools/sheet.py layout*)"
+  ]
+}
