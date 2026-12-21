@@ -1,5 +1,7 @@
 # cs-assistant — CS(유지보수) 오케스트레이터
 
+**“CS돌려”** 라고 이 저장소를 연 Codex 또는 Claude Code에서 요청하세요. [기동 스킬](.claude/skills/cs-start/SKILL.md)이 설치 상태를 확인하고 멈춘 서비스만 시작합니다. 최초 Google 로그인 등 계정 소유자가 직접 해야 하는 단계가 있으면 안내합니다. 새 스킬이 보이지 않으면 저장소에서 새 세션을 여세요.
+
 [CS 설치 및 현장 사용법](docs/maintenance.md) · [유지보수 스킬](.claude/skills/maintenance-case/SKILL.md)
 
 ## 시작하기
